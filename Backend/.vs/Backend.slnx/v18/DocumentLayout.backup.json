@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|d:\\dotnet tutorial sg\\studentmanagementsystem\\backend\\backend\\services\\scheduleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|solutionrelative:backend\\services\\scheduleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|d:\\dotnet tutorial sg\\studentmanagementsystem\\backend\\backend\\models\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|solutionrelative:backend\\models\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|d:\\dotnet tutorial sg\\studentmanagementsystem\\backend\\backend\\controllers\\schedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|solutionrelative:backend\\controllers\\schedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|d:\\dotnet tutorial sg\\studentmanagementsystem\\backend\\backend\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|solutionrelative:backend\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|d:\\dotnet tutorial sg\\studentmanagementsystem\\backend\\backend\\controllers\\complaintscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|solutionrelative:backend\\controllers\\complaintscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|d:\\dotnet tutorial sg\\studentmanagementsystem\\backend\\backend\\services\\noticeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|solutionrelative:backend\\services\\noticeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|d:\\dotnet tutorial sg\\studentmanagementsystem\\backend\\backend\\controllers\\noticecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|Backend\\Backend.csproj|solutionrelative:backend\\controllers\\noticecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Schedule.cs",
+              "DocumentMoniker": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Models\\Schedule.cs",
+              "RelativeDocumentMoniker": "Backend\\Models\\Schedule.cs",
+              "ToolTip": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Models\\Schedule.cs",
+              "RelativeToolTip": "Backend\\Models\\Schedule.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T05:46:22.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ScheduleController.cs",
+              "DocumentMoniker": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Controllers\\ScheduleController.cs",
+              "RelativeDocumentMoniker": "Backend\\Controllers\\ScheduleController.cs",
+              "ToolTip": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Controllers\\ScheduleController.cs",
+              "RelativeToolTip": "Backend\\Controllers\\ScheduleController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAqwCYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T09:53:22.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ScheduleServices.cs",
+              "DocumentMoniker": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Services\\ScheduleServices.cs",
+              "RelativeDocumentMoniker": "Backend\\Services\\ScheduleServices.cs",
+              "ToolTip": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Services\\ScheduleServices.cs",
+              "RelativeToolTip": "Backend\\Services\\ScheduleServices.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvw4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T09:46:40.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Backend\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Backend\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAgwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T10:51:59.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ComplaintsController.cs",
+              "DocumentMoniker": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Controllers\\ComplaintsController.cs",
+              "RelativeDocumentMoniker": "Backend\\Controllers\\ComplaintsController.cs",
+              "ToolTip": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Controllers\\ComplaintsController.cs",
+              "RelativeToolTip": "Backend\\Controllers\\ComplaintsController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAiwCUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:58:22.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NoticeController.cs",
+              "DocumentMoniker": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Controllers\\NoticeController.cs",
+              "RelativeDocumentMoniker": "Backend\\Controllers\\NoticeController.cs",
+              "ToolTip": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Controllers\\NoticeController.cs",
+              "RelativeToolTip": "Backend\\Controllers\\NoticeController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwDEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T05:20:47.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NoticeServices.cs",
+              "DocumentMoniker": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Services\\NoticeServices.cs",
+              "RelativeDocumentMoniker": "Backend\\Services\\NoticeServices.cs",
+              "ToolTip": "D:\\Dotnet Tutorial sg\\StudentManagementSystem\\Backend\\Backend\\Services\\NoticeServices.cs",
+              "RelativeToolTip": "Backend\\Services\\NoticeServices.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAhwBIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T05:13:48.249Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
